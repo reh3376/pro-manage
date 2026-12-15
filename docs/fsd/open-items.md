@@ -1,6 +1,6 @@
 # Owner Decision Checklist (consolidated open items)
 
-Status: **Living list** · Last updated: 2026-10-16
+Status: **Living list** · Last updated: 2026-12-15
 
 Every FSD section ends with an "Open items" block. This page collects the ones that need the owner, the company, or the MDEMG maintainer to answer, grouped by **what each answer unblocks**, so they can be worked in one sitting. The section blocks remain the detailed record; when an item is answered here, the answer is folded into the section and the row is marked done.
 
@@ -72,6 +72,21 @@ How to use: fill the **Answer** column (or reply in conversation with the item i
 | OI-45 | UxTS later items: will MDEMG's UAMS Go runner exist before Phase 2; is the UVTS guidance-relevance corpus worth building in Phase 3 and who grades it; who owns UPMTS; are UATS specs published externally? | *defaults:* spec-only until runner; yes, graded by Maintenance and Operations leads; metrics team with Finance; internal only | Phase 2 and 3 test governance | §12 | |
 | OI-46 | Retention: GuidanceOutcome snapshots not tied to a governed action; generated export artifacts? | *defaults:* 180 days; 90 days ad hoc | Storage sizing | §06, §09, §11 | |
 | OI-47 | OCR-index imported CAR scans for search? | *default:* yes, metadata only, nothing to MDEMG | Onboarding tool | §16 | |
+
+## F. Contractor-delivery extension (proposed `§17` to `§20`; gates the contractor pilot)
+
+Proposed recommendations are in the [contractor-delivery roadmap](./roadmap-contractor-delivery.md). Nothing here is ratified, so no answer is accepted by silence.
+
+| Id | Question | Options / recommendation | Unblocks | Ref | Answer |
+|---|---|---|---|---|---|
+| OI-67 | Drafting models for agents: local only, or hosted by data class? | *recommended:* hosted for `public` and `internal` through the model gateway and egress allow-list if the firm's IT agrees; `client_confidential` per client contract; `restricted` never in prompts. MDEMG stays local either way | `pm-agents` host shape; `§06` and `§11` amendments | §18, §06, §11 | |
+| OI-68 | Ratify the agent rules: own identities, draft-first tiers, the never-grantable list, IT-owned kill switch, external-content rule? | *recommended:* ratify as written in `§18` | Slice C0-2 | §18 | |
+| OI-69 | Model storage: new `Model` entity or extend `DocumentRevision`? | *recommended:* extend `DocumentRevision` with a `ModelArtifact` child table | BIM-0 | §20 | |
+| OI-70 | Model path: IFC open path, APS first, or hybrid? | *recommended:* IFC first; `BIMi_APS` only if the firm works in Autodesk Construction Cloud | BIM-0, BIM-4 | §20 | |
+| OI-71 | Element extraction or GIS overlays first? | *recommended:* elements first, georeferencing captured from the first upload | BIM-2, BIM-3 order | §20 | |
+| OI-72 | First pilot type: owner capital project or contractor delivery project? | *recommended:* contractor delivery | `§17` slices | §17 | |
+| OI-73 | The pilot firm's systems: IdP, file store, project tool, accounting, scheduling, hosting, monitoring | To be confirmed with the firm's IT lead; `§17` and `§19` mark current guesses as assumed | `CPMi` yes or no; `ERPi` backend; deployment | §17, §19 | |
+| OI-74 | Own the RFI and submittal logs in pro_manage, or mirror the firm's project tool? | *recommended:* mirror if the firm runs Procore or ACC; own if spreadsheets and email | `CPMi`; C1-2, C1-3 | §17 | |
 
 ## E. Technical defaults proposed (accept by silence at ratification)
 

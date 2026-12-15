@@ -236,6 +236,7 @@ Everything outside the spine, with what pulls it in and the earliest phase it is
 | UPMTS; UBTS and UOBS full runs; UVTS candidate | Enough derived metrics and SLO data to govern | 2 to 3 | `§12` |
 | Load test, DR drill, security review, manifest pins, Kubernetes readiness | Before site-wide rollout | 4 | `§11` |
 | Pattern B MDEMG plugin; ML forecasting | Year two | GA+ | `§06` |
+| Contractor delivery mode, agent actors, small-firm installation, models and GIS (**proposed**) | A contractor pilot; sequenced in [roadmap-contractor-delivery.md](./roadmap-contractor-delivery.md), which pulls the EPCM delivery objects and document control from the contractor's side | 2 (scenario A: by pull) | `§17` to `§20` |
 
 ## Dependencies and critical path
 
@@ -313,3 +314,4 @@ Each phase produces concrete, named artifacts that enable the next phase:
 - Confirm the MDEMG version pin and model pin for the project, and the `pm-mdemg-01` host shape.
 - Confirm which Phase 2 connector backends are highest-value for the owner's company (shapes effort allocation).
 - Decide whether a parallel K8s cluster is stood up in Phase 4 or deferred.
+- Ratify or amend the proposed contractor-delivery extension (`§17` to `§20` and its companion roadmap), including OI-67 to OI-74.

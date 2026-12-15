@@ -41,6 +41,11 @@ It is for a single company, hosted on the company's intranet in containers, tune
 | Integrations catalog (ERPi, IdPi, Sigi, Schedulei, Doci, Commsi, Metrici, HSEi, CMMSi) | [`docs/fsd/10-integrations.md`](./docs/fsd/10-integrations.md) |
 | Connector SDK (build new `<Type>i_<CODE>` modules) | [`docs/fsd/15-connector-sdk.md`](./docs/fsd/15-connector-sdk.md) |
 | Onboarding, data migration, and adoption (levels, bulk import, waves, change management, scorecard) | [`docs/fsd/16-onboarding-migration-and-adoption.md`](./docs/fsd/16-onboarding-migration-and-adoption.md) |
+| *Proposed:* contractor delivery mode for engineering and construction firms | [`docs/fsd/17-contractor-delivery-mode.md`](./docs/fsd/17-contractor-delivery-mode.md) |
+| *Proposed:* agent actors (own identities, draft-first tiers, IT-owned kill switch, model placement by data class) | [`docs/fsd/18-agent-actors.md`](./docs/fsd/18-agent-actors.md) |
+| *Proposed:* small-firm installation profile | [`docs/fsd/19-small-firm-installation.md`](./docs/fsd/19-small-firm-installation.md) |
+| *Proposed:* models, drawings, and GIS (BIMi) | [`docs/fsd/20-models-drawings-and-gis.md`](./docs/fsd/20-models-drawings-and-gis.md) |
+| *Proposed:* contractor-delivery companion roadmap | [`docs/fsd/roadmap-contractor-delivery.md`](./docs/fsd/roadmap-contractor-delivery.md) |
 | Operations & non-functional requirements | [`docs/fsd/11-ops-and-nfr.md`](./docs/fsd/11-ops-and-nfr.md) |
 | Test governance (UxTS: hashed contract specs per surface, framework matrix, adjudication registries) | [`docs/fsd/12-test-governance-uxts.md`](./docs/fsd/12-test-governance-uxts.md) |
 | **The project as equipment: Project TPM (core concept)** | [`docs/fsd/14-project-as-equipment.md`](./docs/fsd/14-project-as-equipment.md) |
