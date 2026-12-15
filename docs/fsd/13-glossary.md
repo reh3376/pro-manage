@@ -23,6 +23,14 @@ Terms, acronyms, and project-specific names.
 | **Asset / AssetClass** | A physical piece of equipment and its type. Planned assets are owned in pro_manage until turnover; in-service assets are mirrored from the CMMS. |
 | **Loss / LossCategory / LossEvent** | Production losses in the Six Big Losses + site loss tree; LossEvents are harvested, priced time-series records. |
 | **BusinessCasePromise** | One measurable CAR commitment with its CAR-time baseline, measurement basis, and dollar value. |
+| **Delivery mode** | *(Proposed, `§17`.)* `owner_capital` or `contractor_delivery` on a Project; selects templates, gates, and dashboards. |
+| **AgentIdentity / AgentDraft** | *(Proposed, `§18`.)* A software agent's own principal, and a prepared action waiting for a person to accept, edit, or reject it. |
+| **Action tier** | *(Proposed, `§18`.)* How far an agent may go for one action kind: `draft`, `approve`, or `automatic`. Everything starts at `draft`. |
+| **Data class** | *(Proposed, `§18`.)* `public`, `internal`, `client_confidential`, or `restricted`; decides which model, if any, may process a record. |
+| **PCO** | *(Proposed, `§17`.)* Potential change order: a priced exposure that may become a contractual change order. |
+| **Schedule of values / pay application** | *(Proposed, `§17`.)* A contract's billing lines, and the periodic claim against them. Drafted in pro_manage, invoiced in accounting. |
+| **SpecSection** | *(Proposed, `§17`.)* One section of the project manual (CSI MasterFormat number) with its submittal and closeout requirements. |
+| **ModelArtifact** | *(Proposed, `§20`.)* A derived file of a model revision: XKT preview, thumbnail, element extract, or 3D tiles. |
 | **ProjectHealthReview** | Recorded recurring review of an in-flight project with owned actions. |
 | **Workflow role** | A role named on an approval stage (e.g. `site_operations_lead`, `commissioning_engineer`), resolved to a pool when the stage opens. See `§04`. |
 | **Policy variable** | A named, admin-configurable threshold or setting (e.g. `car.threshold.vp_finance`) with a global default and optional project-type, portfolio, and per-project overrides; captured into each workflow when it starts. See `§08`. |
@@ -40,6 +48,8 @@ Terms, acronyms, and project-specific names.
 | **IFS projection / IFS Connect / Event Action** | IFS Cloud's integration surfaces: OData v4 REST APIs (projections), its built-in integration broker (Connect), and configurable outbound REST calls on business events (Event Actions). Used by `ERPi_IFS`. |
 | **IFS Cloud** | ERP + EAM + field service platform with a capital-projects module; first target ERP (`ERPi_IFS`). |
 | **IdPi** | Identity provider (SSO) connector. OIDC + SAML abstractions. |
+| **CPMi** | *(Proposed, `§17`.)* Construction project management tool connector (Procore, Autodesk Construction Cloud): RFIs, submittals, daily logs, drawing sets, change events. |
+| **BIMi** | *(Proposed, `§20`.)* Model source connector: list, fetch, and subscribe to model revisions; optional element extraction. |
 | **Sigi** | E-signature connector. DocuSign at launch; Adobe Sign, OneSpan, etc. in reach. |
 | **Schedulei** | Schedule-tool connector. MS Project, Primavera P6, Smartsheet. |
 | **Doci** | Document-store connector with permission mirroring. SharePoint, Drive, Confluence. |

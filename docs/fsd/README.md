@@ -175,8 +175,13 @@ The FSD is split into focused sections. For a complete picture, read in order. F
 | 14 | [project-as-equipment.md](./14-project-as-equipment.md) | **Core concept.** The project as equipment: OEE and Six Big Losses mapped to project delivery, the eight pillars applied, version-1 implementation, open questions, prior art |
 | 15 | [connector-sdk.md](./15-connector-sdk.md) | Connector SDK: module runtime, integration helpers (OAuth, SAML/OIDC, OData, idempotency, ETags, polling, inbound events), mapping layer, conformance kit, scaffolding CLI, module manifest, versioning |
 | 16 | [onboarding-migration-and-adoption.md](./16-onboarding-migration-and-adoption.md) | Onboarding levels, data migration sources and the bulk-import tool, cut-over rules (history imported, never re-approved), waves, change management (sponsor, change lead, champions), mandatory-use dates, training, support, adoption scorecard |
+| 17 | [contractor-delivery-mode.md](./17-contractor-delivery-mode.md) | **Proposed.** Contractor delivery mode for engineering and construction services firms: delivery mode on the project, prime and subcontract directions, client as a contract-scoped contributor, RFI, submittal, PCO, daily report, meeting, owner progress report, pay application, and contractor closeout |
+| 18 | [agent-actors.md](./18-agent-actors.md) | **Proposed.** Agents as principals with their own identities: draft-first action tiers, never-grantable actions, kill switch owned by IT, external-content rule, model placement by data class, draft metrics |
+| 19 | [small-firm-installation.md](./19-small-firm-installation.md) | **Proposed.** Deployment for a firm of about 30 staff: two hosts plus the MDEMG host, backups instead of standbys, the firm's own IdP and monitoring |
+| 20 | [models-drawings-and-gis.md](./20-models-drawings-and-gis.md) | **Proposed.** BIMi: models as document revisions with derived artifacts, IFC to XKT previews, element links, georeferencing and GIS, optional APS |
 | n/a | [roadmap.md](./roadmap.md) | Thin spine, delivery scenarios, layer catalogue, phased delivery, milestones, dependencies, risks |
 | n/a | [open-items.md](./open-items.md) | **Owner decision checklist:** every open item across the FSD, grouped by what it unblocks (Phase 0, first real CAR, wave 1, later, technical defaults), with an answer column |
+| n/a | [roadmap-contractor-delivery.md](./roadmap-contractor-delivery.md) | **Proposed.** Companion roadmap for §17 to §20: agent control plane first, first agents on the firm's existing tools, contractor-mode slices, commercial and closeout, models pulled last; recommendations on the open BIM decisions |
 
 ### Quick paths
 
@@ -185,7 +190,8 @@ The FSD is split into focused sections. For a complete picture, read in order. F
 - **Plant operations / maintenance stakeholder:** §14, §01 (success criteria), §07 (TPM/Plant-Ops family), §08 (Early Management exit, Turnover), §06 (MP-information flow)
 - **Platform engineer:** §05, §15, §06, §11, §12
 - **Finance / Compliance:** §04, §07 (TIC/LCC, Benefits Realization), §08 (CAR + chained-hash audit), §11
-- **AI / governance stakeholder:** §06, §12
+- **AI / governance stakeholder:** §06, §12, §18
+- **Engineering and construction firm (contractor pilot):** §17, §18, §19, roadmap-contractor-delivery, §14, §20
 
 ---
 
