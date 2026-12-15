@@ -77,7 +77,6 @@ M2-1 ──▶ M5-1 decks ──▶ M5-2 deck agent
 ## Outside the codebase
 
 - Upstream asks to prepdeck (library entry point, `check --json`, share-copy manifest, Node-free test path). None block M1 to M3; the share manifest makes M4-1 simpler.
-- Confirm the name: the design assumes the "meeting-prep-books bot" is prepdeck. If it is another bot, M1 still applies as the contract.
 
 ## Open items
 

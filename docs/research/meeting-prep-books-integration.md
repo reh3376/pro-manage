@@ -2,7 +2,7 @@
 
 **Status:** Proposed, not ratified · **Last updated:** 2026-12-15
 **Roadmap:** [roadmap-meeting-prep-books.md](../fsd/roadmap-meeting-prep-books.md)
-**Tool:** prepdeck, https://github.com/reh3376/prepdeck (version 0.1.1, Apache-2.0)
+**Tool:** prepdeck, the meeting-prep-books bot (CLI plus the `prepdeck-book` and `prepdeck-deck` Claude skills), https://github.com/reh3376/prepdeck (version 0.1.1, Apache-2.0)
 
 ## Goal
 
@@ -103,10 +103,6 @@ The integration works with prepdeck as it is. These would make it cleaner; all a
 2. `check --json` for machine-readable problems, so pro_manage can show them next to the source in its editor.
 3. A share-copy manifest listing exactly which cards and fields the share copy kept, for the leak check.
 4. A test path that does not need Node (Playwright is already optional), or a documented container recipe.
-
-## On the name
-
-This design assumes the "meeting-prep-books bot" is prepdeck and its `prepdeck-book` skill. If it is a separate bot, the design still holds: the meeting brief (Phase 1) is the integration point, and any bot that can read it can build the book.
 
 ## Proposed open items
 
