@@ -182,6 +182,7 @@ The FSD is split into focused sections. For a complete picture, read in order. F
 | n/a | [roadmap.md](./roadmap.md) | Thin spine, delivery scenarios, layer catalogue, phased delivery, milestones, dependencies, risks |
 | n/a | [open-items.md](./open-items.md) | **Owner decision checklist:** every open item across the FSD, grouped by what it unblocks (Phase 0, first real CAR, wave 1, later, technical defaults), with an answer column |
 | n/a | [roadmap-contractor-delivery.md](./roadmap-contractor-delivery.md) | **Proposed.** Companion roadmap for §17 to §20: agent control plane first, first agents on the firm's existing tools, contractor-mode slices, commercial and closeout, models pulled last; recommendations on the open BIM decisions |
+| n/a | [roadmap-meeting-prep-books.md](./roadmap-meeting-prep-books.md) | **Proposed.** Meeting prep books and customer presentations with prepdeck: meeting brief first, sidecar build, agent drafting, share copy with a leak check, notes into minutes. Design and open-source reviews in [`docs/research/`](../research/README.md) |
 
 ### Quick paths
 

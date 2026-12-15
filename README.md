@@ -46,6 +46,8 @@ It is for a single company, hosted on the company's intranet in containers, tune
 | *Proposed:* small-firm installation profile | [`docs/fsd/19-small-firm-installation.md`](./docs/fsd/19-small-firm-installation.md) |
 | *Proposed:* models, drawings, and GIS (BIMi) | [`docs/fsd/20-models-drawings-and-gis.md`](./docs/fsd/20-models-drawings-and-gis.md) |
 | *Proposed:* contractor-delivery companion roadmap | [`docs/fsd/roadmap-contractor-delivery.md`](./docs/fsd/roadmap-contractor-delivery.md) |
+| *Proposed:* meeting prep books and customer presentations roadmap | [`docs/fsd/roadmap-meeting-prep-books.md`](./docs/fsd/roadmap-meeting-prep-books.md) |
+| Research notes: open-source project reviews and integration designs | [`docs/research/`](./docs/research/README.md) |
 | Operations & non-functional requirements | [`docs/fsd/11-ops-and-nfr.md`](./docs/fsd/11-ops-and-nfr.md) |
 | Test governance (UxTS: hashed contract specs per surface, framework matrix, adjudication registries) | [`docs/fsd/12-test-governance-uxts.md`](./docs/fsd/12-test-governance-uxts.md) |
 | **The project as equipment: Project TPM (core concept)** | [`docs/fsd/14-project-as-equipment.md`](./docs/fsd/14-project-as-equipment.md) |

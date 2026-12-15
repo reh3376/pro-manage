@@ -237,6 +237,7 @@ Everything outside the spine, with what pulls it in and the earliest phase it is
 | Load test, DR drill, security review, manifest pins, Kubernetes readiness | Before site-wide rollout | 4 | `§11` |
 | Pattern B MDEMG plugin; ML forecasting | Year two | GA+ | `§06` |
 | Contractor delivery mode, agent actors, small-firm installation, models and GIS (**proposed**) | A contractor pilot; sequenced in [roadmap-contractor-delivery.md](./roadmap-contractor-delivery.md), which pulls the EPCM delivery objects and document control from the contractor's side | 2 (scenario A: by pull) | `§17` to `§20` |
+| Meeting prep books and customer presentations (**proposed**) | Customer meetings in contractor mode; sequenced in [roadmap-meeting-prep-books.md](./roadmap-meeting-prep-books.md) after C1-1 | 2 (by pull, after C1-1) | `§09`, `§17`, `§18` |
 
 ## Dependencies and critical path
 
