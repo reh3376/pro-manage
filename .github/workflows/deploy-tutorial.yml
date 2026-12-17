@@ -1,13 +1,29 @@
 name: Deploy Tutorial
 
+# Builds the tutorial (docs/tutorial.md) with tutorial-forge on every branch that
+# touches a tutorial source, and on main publishes the static output to GitHub Pages.
+#
+# - The build job proves the deck still renders (every Mermaid block parses), then
+#   runs the drift gate (scripts/verify_tutorial_embed.py), the build checks
+#   (scripts/check_tutorial_build.py) and the content checks
+#   (scripts/check_tutorial_content.py) against the fresh build. The build output is
+#   gitignored, never committed.
+# - The deploy job runs on main (or a manual run) only where GitHub Pages is enabled.
+#   Enabling it is a one-time repo-admin action:
+#       gh api -X POST repos/<owner>/<repo>/pages -f build_type=workflow
+#   Where it is not enabled (a fork), the deploy is skipped with a notice, never failed.
+
 on:
   push:
-    branches: [main]
+    branches: ["**"]
     paths:
-      - 'docs/tutorial.md'
-      - 'scripts/tutorial-forge/**'
-      - 'tutorial.config.json'
-      - '.github/workflows/deploy-tutorial.yml'
+      - "docs/tutorial.md"
+      - "tutorial.config.json"
+      - "scripts/tutorial-forge/**"
+      - "scripts/verify_tutorial_embed.py"
+      - "scripts/check_tutorial_build.py"
+      - "scripts/check_tutorial_content.py"
+      - ".github/workflows/deploy-tutorial.yml"
   workflow_dispatch:
 
 concurrency:
@@ -21,29 +37,58 @@ permissions:
 
 jobs:
   build:
+    name: build-tutorial
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: '22'
-          cache: 'npm'
-          cache-dependency-path: 'scripts/tutorial-forge/package-lock.json'
-      - name: Install tutorial-forge deps
+          # puppeteer 25 and mermaid 12 (tutorial-forge 1.1.0) need Node 22.12+.
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scripts/tutorial-forge/package-lock.json
+      - name: Install tutorial-forge dependencies
         working-directory: scripts/tutorial-forge
-        run: npm ci
-      - name: Build tutorial
+        env:
+          # Puppeteer downloads Chromium on install; the mermaid render needs it.
+          PUPPETEER_SKIP_DOWNLOAD: "false"
+        run: npm ci --no-audit --no-fund
+      - name: Test tutorial-forge (pins, slugs, TOC labels, favicon)
+        working-directory: scripts/tutorial-forge
+        run: npm test
+      - name: Build the tutorial
         run: node scripts/tutorial-forge/cli.mjs build --config tutorial.config.json
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
+      - name: Verify the breadcrumb (drift gate)
+        run: python3 scripts/verify_tutorial_embed.py
+      - name: Check the build invariants
+        run: python3 scripts/check_tutorial_build.py
+      - name: Check the content against the standard
+        run: python3 scripts/check_tutorial_content.py
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: build/tutorial-static
 
   deploy:
+    name: deploy-pages
     needs: build
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - id: deploy
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
+      - name: Is GitHub Pages enabled for this repository?
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${GITHUB_REPOSITORY}/pages" >/dev/null 2>&1; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::GitHub Pages is not enabled for ${GITHUB_REPOSITORY}; deploy skipped. Enable once with: gh api -X POST repos/${GITHUB_REPOSITORY}/pages -f build_type=workflow"
+          fi
+      - name: Deploy to GitHub Pages
+        if: steps.pages.outputs.enabled == 'true'
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

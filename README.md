@@ -56,7 +56,7 @@ It is for a single company, hosted on the company's intranet in containers, tune
 | Owner decision checklist (every open item, grouped by what it unblocks) | [`docs/fsd/open-items.md`](./docs/fsd/open-items.md) |
 | Engineering backlog (repo hardening, tooling, hygiene items) | [`docs/backlog.md`](./docs/backlog.md) |
 | How an AI coding agent authors and opens PRs here (branch rule, checks, doc sweep, CI watch, wait for review) | [`docs/AGENT_WORKFLOW.md`](./docs/AGENT_WORKFLOW.md) |
-| **Onboarding tutorial** (one scrollable page with a sidebar and diagrams; published to GitHub Pages on every push to `main` that touches it; `make tutorial` renders it locally from `docs/tutorial.md`) | [reh3376.github.io/pro-manage](https://reh3376.github.io/pro-manage/), source [`docs/tutorial.md`](./docs/tutorial.md), built by [`scripts/tutorial-forge`](./scripts/tutorial-forge/README.md) |
+| **Onboarding tutorial** (one page, two tracks: software dev and contributor onboarding, and an end-user overview; published to GitHub Pages on every push to `main` that touches it; `make check-tutorial` builds and checks it locally from `docs/tutorial.md`, held to the [repo-tutorial](https://github.com/reh3376/repo-tutorial) content standard) | [reh3376.github.io/pro-manage](https://reh3376.github.io/pro-manage/), source [`docs/tutorial.md`](./docs/tutorial.md), built by [`scripts/tutorial-forge`](./scripts/tutorial-forge/README.md) |
 
 ---
 
