@@ -4,11 +4,11 @@ title: pro_manage Onboarding Tutorial
 
 # pro_manage
 
-## Owner-side capital-project management for TPM-driven process industries
+## Project management for owners, engineering and construction firms, and consultants in TPM-driven process industries
 
 Onboarding tutorial · two tracks from one landing fork · software-dev / contributor onboarding and an end-user overview.
 
-`Last verified: 2026-12-17` against the repository `reh3376/pro-manage` at commit `17ac2ed` on branch `main` (thin spine through slice 12). Both tracks are reviewed against each change that alters a claim they make, and this date moves with each update.
+`Last verified: 2026-12-17` against the repository `reh3376/pro-manage` at commit `74d88c4` on branch `main` (thin spine through slice 12). Both tracks are reviewed against each change that alters a claim they make, and this date moves with each update.
 
 **Companions**: [`README.md`](https://github.com/reh3376/pro-manage/blob/main/README.md) · [`FSD`](https://github.com/reh3376/pro-manage/blob/main/docs/fsd/README.md) · [`roadmap`](https://github.com/reh3376/pro-manage/blob/main/docs/fsd/roadmap.md) · [`open items`](https://github.com/reh3376/pro-manage/blob/main/docs/fsd/open-items.md) · [`backlog`](https://github.com/reh3376/pro-manage/blob/main/docs/backlog.md) · [`AGENT_WORKFLOW`](https://github.com/reh3376/pro-manage/blob/main/docs/AGENT_WORKFLOW.md)
 
@@ -27,7 +27,7 @@ Two walkthroughs branch from here.
 
 | | **Software Dev / Contributor Onboarding** | **End User Overview** |
 |---|---|---|
-| **For** | engineers and AI coding agents who will build pro_manage: pm-core, the sidecar, the frontend, connector modules | the people who will run capital projects in it: project owners, approvers, teammates, site operations and maintenance reps, platform admins |
+| **For** | engineers and AI coding agents who will build pro_manage: pm-core, the sidecar, the frontend, connector modules | the people who will run projects in it, at the plant owner or at an engineering, construction or consulting firm: project owners and managers, approvers, teammates, site operations and maintenance reps, platform admins |
 | **Depth** | ~80 min, file, command and contract pointers throughout | ~35 min, plain language, no code |
 | **Covers** | the domain, the governed CAR, identity and access, architecture, connectors, test governance, contributing | the idea behind it, getting capital approved, your role and screens, your other systems, what exists today |
 | **Next** | Continue below ↓ (Contents → F1 Opening) | [Jump to the End User path →](#end-user-path) |
@@ -89,10 +89,11 @@ note:
 
 ## What pro_manage Is
 
-**pro_manage carries a capital project from Front-End Loading through Vertical Startup to Benefits Realization, and makes the TPM loop legible, auditable and inheritable from one project to the next.**
+**pro_manage carries a project from Front-End Loading through Vertical Startup to Benefits Realization, and makes the TPM loop legible, auditable and inheritable from one project to the next.**
 
-- It is an owner-side system: built for the company that owns the plant and runs capital projects with EPCM and contractor partners.
-- It serves one company, hosted on that company's intranet in containers, sized for 100 to 500 users across 200 or more concurrent projects, from a $25,000 refurbishment to a $250,000,000 greenfield.
+- It is for any team that runs projects and needs project managers: the company that owns the plant and the engineering, construction, EPCM and consulting firms that design, build and manage projects for it.
+- What is built today follows the owner's capital path, the governed CAR. Running pro_manage from the delivery side, as the firm doing the work, is designed in FSD §17 and not built yet ([F9](#f9--conclusion)).
+- Each organization runs its own installation, hosted on its intranet in containers, sized for 100 to 500 users across 200 or more concurrent projects, from a $25,000 refurbishment to a $250,000,000 greenfield.
 - Its target is distilling, bottling, food and beverage, chemicals and similar process industries where TPM is the operating language.
 - It is the system for TPM's EEM pillar and for capital-scale Focused Improvement. It integrates with the plant's operations TPM tools instead of rebuilding them.
 
@@ -101,13 +102,14 @@ note:
 Every capability, workflow and metric ties back to that question.
 
 note:
-- Source: `README.md` What this is; `docs/fsd/01-vision-and-scope.md`; `docs/fsd/README.md` What pro_manage is.
+- Source: `README.md` What this is; `docs/fsd/01-vision-and-scope.md`; `docs/fsd/README.md` What pro_manage is; `docs/fsd/17-contractor-delivery-mode.md` (proposed delivery side).
+- The README and FSD §01 still describe pro_manage as owner-side only; this deck reflects the wider audience ahead of that documentation update.
 
 ---
 
 ## The Core Idea: The Project as Equipment
 
-**pro_manage treats the capital project itself as a piece of equipment and manages it with TPM.**
+**pro_manage treats the project itself as a piece of equipment and manages it with TPM.**
 
 A plant names, prices and eliminates the losses on its machines. Capital projects report two variances, cost and schedule, which say how far off a project is but not where the time and money went. pro_manage applies the same discipline to the project's own losses:
 
@@ -225,7 +227,8 @@ note:
 
 ## F1 Recap → F2
 
-- pro_manage is an owner-side capital-project system organized around one question: did the asset start up clean, and could Operations and Maintenance run it.
+- pro_manage is a project-management system for plant owners and for the engineering, construction and consulting teams that deliver their projects, organized around one question: did the asset start up clean, and could Operations and Maintenance run it.
+- What is built today is the owner's capital path; the delivery-side mode for those firms is designed, not built.
 - Its core idea is to manage the project itself as equipment, with priced losses; that idea is designed, and its measurement is not built yet.
 - The thin spine, one governed CAR end to end, runs today against development backends.
 - The FSD is the contract; its Decisions on record are what the code is held to.
@@ -853,11 +856,11 @@ note:
 
 ## Proposed, Not Ratified
 
-**Four FSD sections describe a contractor-side extension. They are proposals, and nothing in them is built.**
+**Four FSD sections extend pro_manage to the firms that deliver projects. They are proposals, and nothing in them is built.**
 
 | Section | Proposes |
 |---|---|
-| §17 Contractor delivery mode | pro_manage for engineering and construction firms delivering projects |
+| §17 Contractor delivery mode | pro_manage run from the delivery side by engineering, construction, EPCM and engineering services or consulting firms |
 | §18 Agent actors | AI agents with their own identities, draft-first tiers, an IT-owned kill switch, model placement by data class |
 | §19 Small-firm installation | an installation profile for small firms |
 | §20 Models, drawings and GIS | BIMi: models, drawings and GIS |
@@ -893,7 +896,7 @@ note:
 
 **Nav**: [⇤ TOC](#table-of-contents) · [⇅ Landing fork](#landing-fork) · [U2 →](#u2--project-as-equipment)
 
-This track is for the people who will run capital projects in pro_manage: project owners, approvers, project teammates, site operations and maintenance reps, and platform admins. No code. Plain language. It is complete on its own.
+This track is for the people who will run projects in pro_manage, whether at the company that owns the plant or at an engineering, construction or consulting firm: project owners and managers, approvers, project teammates, site operations and maintenance reps, and platform admins. No code. Plain language. It is complete on its own.
 
 | Section | What it gives |
 |---|---|
@@ -912,16 +915,17 @@ note:
 
 ## What pro_manage Is For
 
-**pro_manage is where your company runs its capital projects, from the first idea to proving the new equipment delivered what was promised.**
+**pro_manage is where your team runs its projects, from the first idea to proving the new equipment delivered what was promised, whether you own the plant or design, build or manage projects for the company that does.**
 
 - It follows a project from early planning (Front-End Loading), through approval and construction, to a clean startup and the months after, when the business case is checked against reality.
 - It keeps what your plants learn from running equipment, and puts it in front of the people designing the next project.
 - It works alongside the systems you already use, such as the ERP and the maintenance system, instead of replacing them.
+- Engineering, construction and consulting staff already work in an owner's projects on their own packages. Running your own projects in pro_manage as the delivering firm is designed but not built yet ([U6](#u6--what-exists-today)).
 
 The question it is built to answer: *did the new equipment start up clean, and could Operations and Maintenance run what they were handed?*
 
 note:
-- Source: `README.md` What this is; `docs/fsd/01-vision-and-scope.md`.
+- Source: `README.md` What this is; `docs/fsd/01-vision-and-scope.md`; `docs/fsd/17-contractor-delivery-mode.md` (proposed).
 
 ---
 
@@ -940,7 +944,7 @@ note:
 
 ## Treating a Project Like a Machine
 
-**A good plant knows exactly where its machines lose time and money; pro_manage aims to give capital projects the same view.**
+**A good plant knows exactly where its machines lose time and money; pro_manage aims to give projects the same view.**
 
 On the plant floor, nobody accepts "the line was slow this week". The line's lost time is measured, priced in dollars, ranked, and the biggest loss gets a team.
 
@@ -960,9 +964,10 @@ note:
 - Losses are meant to be captured as a by-product of work you already do: questions to the designer, submittals, work packages, inspections. Nobody keeps a separate loss log.
 - When a project's business case promises savings, those promises are written down with how they will be measured, so they can be checked after startup.
 - What a plant learns about a kind of equipment (what failed, what was hard to clean or change over) is kept by equipment type, so the next project of that type sees it.
+- For a firm delivering projects, every day lost to waiting for information or approval, and every piece of rework, comes out of its margin. The design for that side is proposed, not built.
 
 note:
-- Source: `docs/fsd/14-project-as-equipment.md` (How pro_manage implements version 1); `docs/fsd/03-domain-model.md` (BusinessCasePromise, MPInformation).
+- Source: `docs/fsd/14-project-as-equipment.md` (How pro_manage implements version 1); `docs/fsd/03-domain-model.md` (BusinessCasePromise, MPInformation); `docs/fsd/17-contractor-delivery-mode.md` (Why a contractor mode).
 
 ---
 
@@ -1037,7 +1042,7 @@ note:
 | Project Owner | own the project end to end: draft the CAR, invite the team, decide who sees what, approve stage 1 |
 | Finance Approver, VP Finance, CFO, CEO | decide your stage of the approval chain before its deadline |
 | Project Teammate (Editor or Viewer) | edit or read the parts of the project you were given |
-| EPCM or contractor contributor | work on your own packages under your contract |
+| Engineering, construction or consulting contributor (EPCM, contractor, consultant) | work on your own packages under your contract |
 | Site Operations and Maintenance reps | bring plant experience into design, and inherit what gets built |
 | Portfolio Executive | read across projects and approve the largest requests |
 | Platform Admin | manage sites and approver groups; cannot read a project without being on it |
@@ -1125,7 +1130,7 @@ note:
 | loss tracking on projects, design reviews, turnover packages, checking benefits after startup | designed, not built |
 | dashboards, risk, schedule, documents and procurement | planned for the next phase |
 | delegating approvals while away | not built yet |
-| support for contractors and small firms, and AI agents doing routine work | proposed in the design, not decided or built |
+| to run your own projects as an engineering, construction or consulting firm, a small-firm installation, and AI agents doing routine work | proposed in the design, not decided or built |
 
 **Next**: where to read further.
 
