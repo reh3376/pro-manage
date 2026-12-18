@@ -6,7 +6,7 @@ Terms, acronyms, and project-specific names.
 
 | Term | Meaning |
 |---|---|
-| **pro_manage** | This application. Capital-project management + data curation + metric tracking for a single company. |
+| **pro_manage** | This application. Project management + data curation + metric tracking for engineering, construction, and capital projects, used by plant owners and by the engineering, construction, and consulting firms that deliver their projects; one installation per organization. |
 | **pm-core** | The Go backend monolith. Serves REST + gRPC + SSE. |
 | **pm-sidecar** | The Python sidecar for render/xlsx/derived-metric work. |
 | **pm-workers** | Go background jobs (scheduler, outbox drain, nudges, SLA tick). |

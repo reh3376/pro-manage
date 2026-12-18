@@ -1,10 +1,10 @@
 # 17: Contractor Delivery Mode (Engineering and Construction Services)
 
-**Status:** Proposed, not ratified · **Last updated:** 2026-12-15 · **Owner:** Roger Henley
+**Status:** Proposed, not ratified (the direction is ratified in `§01`, 2026-12-18) · **Last updated:** 2026-12-18 · **Owner:** Roger Henley
 
 This section adds a second way to run a project in pro_manage: from the side of the firm that designs and builds it, rather than the owner who pays for it. It is written for a first pilot at a design-build general contractor of about 30 staff with in-house civil and structural engineering, and is meant to hold for EPCM firms and engineering services companies as well.
 
-Everything in this section is a proposal. Nothing here changes a ratified decision in `§01` to `§16` until the owner moves it into a **Decisions on record** block. Where a pilot firm's systems are named, they are **assumptions** until the firm's IT lead confirms them; they are marked *(assumed)*.
+The direction, pro_manage serving the firms that deliver projects as well as the owners who pay for them, is ratified in `§01` (2026-12-18). The design that follows is still a proposal. Nothing here changes a ratified decision in `§01` to `§16` until the owner moves it into a **Decisions on record** block. Where a pilot firm's systems are named, they are **assumptions** until the firm's IT lead confirms them; they are marked *(assumed)*.
 
 Companion documents: [agent actors (§18)](./18-agent-actors.md), [small-firm installation profile (§19)](./19-small-firm-installation.md), [models, drawings and GIS (§20)](./20-models-drawings-and-gis.md), and the [contractor-delivery roadmap](./roadmap-contractor-delivery.md).
 
