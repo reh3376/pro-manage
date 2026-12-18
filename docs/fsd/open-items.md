@@ -75,7 +75,7 @@ How to use: fill the **Answer** column (or reply in conversation with the item i
 
 ## F. Contractor-delivery extension (proposed `§17` to `§20`; gates the contractor pilot)
 
-Proposed recommendations are in the [contractor-delivery roadmap](./roadmap-contractor-delivery.md). Nothing here is ratified, so no answer is accepted by silence.
+Proposed recommendations are in the [contractor-delivery roadmap](./roadmap-contractor-delivery.md). The direction is ratified in `§01` (2026-12-18); the design questions below are not, so no answer is accepted by silence.
 
 | Id | Question | Options / recommendation | Unblocks | Ref | Answer |
 |---|---|---|---|---|---|

@@ -21,7 +21,8 @@
 - **2026-10-14:** **The capital plan cycle is in scope.** Opportunities are first-class, screened with Benefits Realization history in view, ranked onto a fiscal-year plan, and converted into projects; the funnel from opportunity to realized benefit is measurable (`§03`, `§08`).
 - **2026-10-14:** **Onboarding, migration, and adoption are specified, not assumed** (`§16`): three onboarding levels, a bulk-import tool with provenance, history imported never re-approved, waves tied to roadmap criteria, the CAR gate as the adoption lever, a named change lead, and an adoption scorecard.
 - **2026-10-13:** Compliance regime: ISO (specific standards TBD). Baseline is ISO-aligned practices; SOX-grade audit log is a target quality bar even without an explicit SOX obligation.
-- **2026-10-13:** **Target vertical: TPM-driven process industry** (distilling, bottling, food & beverage, chemicals, similar manufacturing). The FSD is written in the vocabulary of that vertical: **CAR, FEL, EEM, Vertical Startup, Benefits Realization, MP information, AACE Estimate Class, TIC vs LCC**. pro_manage is not pretending to be a generic PM tool.
+- **2026-12-18:** **Audience widened; scope stays engineering, construction, and capital projects.** pro_manage is for any team that runs those projects and needs project managers: the company that owns the plant, and the engineering, construction, EPCM and consulting firms that design, build and manage projects for it. Running a project from the delivery side, as the firm doing the work, is the direction of record; how it works (`§17` to `§20`, P17-01 to P17-08) stays proposed until ratified there. Each organization runs its own single-company installation. TPM-driven process industries remain the **lead vertical, not a limit**. Software sprints, marketing campaigns, and operational tickets stay out of scope. Supersedes in part the 2026-10-13 target-vertical entry and the owner-only framing in the Mission and "What pro_manage is not".
+- **2026-10-13:** **Target vertical: TPM-driven process industry** (distilling, bottling, food & beverage, chemicals, similar manufacturing). The FSD is written in the vocabulary of that vertical: **CAR, FEL, EEM, Vertical Startup, Benefits Realization, MP information, AACE Estimate Class, TIC vs LCC**. pro_manage is not pretending to be a generic PM tool. *(Widened 2026-12-18: lead vertical, not a limit; see above.)*
 - **2026-10-13:** The project lifecycle maps **one-to-one** onto the six EEM stages (Concept/Planning → Design → Fabrication/Build → Installation → Commissioning → Early Management Period), with explicit gates and exit criteria at each. See §03.
 - **2026-10-13:** The organizing success question for every project, from the operator's seat: *"Did the asset start up clean, and did operations and maintenance inherit something they could run?"*
 - **2026-10-14:** **Pillar scope.** pro_manage is the system for the **EEM pillar and capital-scale Focused Improvement** projects. It **integrates with, and does not replace,** the operations TPM stack (CMMS, connected-worker, OEE/loss platforms such as Cryotos, Fabrico, Redzone, L2L, Augmentir, MaintainX, Fiix). It reads losses, abnormality tags, and failure history in; it hands assets and turnover packages out. Informed by the owner's TPM software market review (Oct 2026), which found no PM application structured around TPM.
@@ -32,7 +33,7 @@
 
 ## Mission
 
-pro_manage is the single pane of glass for the company's capital-project portfolio. From a $25,000 refurbishment to a $250,000,000 greenfield build, every project lives in pro_manage with the same shape: one owner, delegated team access, structured budgets and schedules, continuously-captured metrics, formal approval gates (CAR), and institutional memory that survives staff turnover and asset generations.
+pro_manage is the single pane of glass for an organization's portfolio of engineering, construction, and capital projects, whether that organization owns the plant or designs, builds, or manages projects for the owner. From a $25,000 refurbishment to a $250,000,000 greenfield build, every project lives in pro_manage with the same shape: one owner, delegated team access, structured budgets and schedules, continuously-captured metrics, formal approval gates (CAR), and institutional memory that survives staff turnover and asset generations.
 
 The organizing lens is **TPM / EEM**. A project is not just "money → schedule → done." It is **MP information harvested from running assets → design that incorporates it → vertical startup → benefits realization**. pro_manage makes that loop legible, auditable, and inheritable. Lessons learned at closeout flow directly into the governance substrate (MDEMG) and resurface automatically when a similar piece of equipment enters Design on the next project.
 
@@ -42,7 +43,7 @@ The direct scorecard for every project, from a plant manager's seat: **the start
 
 ## Problem statement
 
-Today, at this company and in companies like it, capital projects are managed across a patchwork:
+Today, at plant owners and at the engineering, construction, and consulting firms that deliver their projects, projects are managed across a patchwork:
 
 - **Budgets** live in Excel workbooks that diverge from accounting actuals pulled from the ERP.
 - **Schedules** live in Primavera, MS Project, or Smartsheet, rarely synchronized with the budget workbook.
@@ -69,7 +70,7 @@ The cost: slow approvals, forecast surprises, re-litigated decisions, audit find
 - **Not an HR system.** Resource utilization is tracked at a project-allocation level; names, titles, and reporting lines come from the identity provider.
 - **Not a document management system.** Documents are stored, versioned, and permission-filtered within pro_manage, but SharePoint/Drive/Confluence remain the canonical home for large collaborative docs when they already live there; pro_manage links and mirrors permissions.
 - **Not an operations TPM platform.** Autonomous Maintenance (CIL/CILT) routines, abnormality tagging, Andon, shift huddles, daily management, and live OEE boards belong in CMMS / connected-worker / MES tools. pro_manage reads their losses, tags, and history and hands them turnover packages; it does not rebuild them.
-- **Not a general-purpose "projects for any purpose" tool.** The domain model is tuned to capital projects. Software sprint tracking, marketing campaigns, and operational tickets belong in tools built for them (Jira, Asana, ServiceNow).
+- **Not a general-purpose "projects for any purpose" tool.** The domain model is tuned to engineering, construction, and capital projects, for owners and for the firms that deliver them. Software sprint tracking, marketing campaigns, and operational tickets belong in tools built for them (Jira, Asana, ServiceNow).
 
 ## In-scope capabilities (MVP + first year)
 

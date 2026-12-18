@@ -91,10 +91,10 @@ note:
 
 **pro_manage carries a project from Front-End Loading through Vertical Startup to Benefits Realization, and makes the TPM loop legible, auditable and inheritable from one project to the next.**
 
-- It is for any team that runs projects and needs project managers: the company that owns the plant and the engineering, construction, EPCM and consulting firms that design, build and manage projects for it.
-- What is built today follows the owner's capital path, the governed CAR. Running pro_manage from the delivery side, as the firm doing the work, is designed in FSD §17 and not built yet ([F9](#f9--conclusion)).
+- It is for any team that runs engineering, construction or capital projects and needs project managers: the company that owns the plant and the engineering, construction, EPCM and consulting firms that design, build and manage projects for it.
+- What is built today follows the owner's capital path, the governed CAR. Running pro_manage from the delivery side, as the firm doing the work, is the direction of record in FSD §01; how it works is proposed in §17 and not built yet ([F9](#f9--conclusion)).
 - Each organization runs its own installation, hosted on its intranet in containers, sized for 100 to 500 users across 200 or more concurrent projects, from a $25,000 refurbishment to a $250,000,000 greenfield.
-- Its target is distilling, bottling, food and beverage, chemicals and similar process industries where TPM is the operating language.
+- Its lead vertical is distilling, bottling, food and beverage, chemicals and similar process industries where TPM is the operating language. That is the first and deepest target, not a limit.
 - It is the system for TPM's EEM pillar and for capital-scale Focused Improvement. It integrates with the plant's operations TPM tools instead of rebuilding them.
 
 > *"Did the asset start up clean, and did Operations and Maintenance inherit something they could run?"*
@@ -102,8 +102,7 @@ note:
 Every capability, workflow and metric ties back to that question.
 
 note:
-- Source: `README.md` What this is; `docs/fsd/01-vision-and-scope.md`; `docs/fsd/README.md` What pro_manage is; `docs/fsd/17-contractor-delivery-mode.md` (proposed delivery side).
-- The README and FSD §01 still describe pro_manage as owner-side only; this deck reflects the wider audience ahead of that documentation update.
+- Source: `README.md` What this is; `docs/fsd/01-vision-and-scope.md` (2026-12-18 audience decision); `docs/fsd/README.md` What pro_manage is; `docs/fsd/17-contractor-delivery-mode.md` (proposed delivery side).
 
 ---
 
@@ -856,7 +855,7 @@ note:
 
 ## Proposed, Not Ratified
 
-**Four FSD sections extend pro_manage to the firms that deliver projects. They are proposals, and nothing in them is built.**
+**Serving the firms that deliver projects is the direction of record (§01, 2026-12-18). Four FSD sections propose how; they are not ratified, and nothing in them is built.**
 
 | Section | Proposes |
 |---|---|

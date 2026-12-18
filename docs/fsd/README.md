@@ -1,16 +1,16 @@
 # pro_manage: Functional Specification Document (FSD)
 
-**Status:** Ratified and under construction: the spine is being built against this FSD one slice per PR, with each section's **Decisions on record** block carrying the implementation notes (see the root README's Status and the roadmap) · **Last updated:** 2026-11-03 · **Owner:** Roger Henley
+**Status:** Ratified and under construction: the spine is being built against this FSD one slice per PR, with each section's **Decisions on record** block carrying the implementation notes (see the root README's Status and the roadmap) · **Last updated:** 2026-12-18 · **Owner:** Roger Henley
 
 ---
 
 ## What pro_manage is
 
-**pro_manage is an owner-side capital-project management, data-curation, and metrics system for a TPM-driven process industry.** It is built to carry a capital project from Front-End Loading through Vertical Startup to Benefits Realization, and to make the loop that TPM is actually about (**MP information harvested from running assets → design that incorporates it → vertical startup → benefits realization**) legible, auditable, and inheritable from one project to the next.
+**pro_manage is a project management, data-curation, and metrics system for owners, engineering and construction firms, and consultants who run engineering, construction, and capital projects, built first for TPM-driven process industries.** It is built to carry a project from Front-End Loading through Vertical Startup to Benefits Realization, and to make the loop that TPM is actually about (**MP information harvested from running assets → design that incorporates it → vertical startup → benefits realization**) legible, auditable, and inheritable from one project to the next.
 
-It is designed for a single company (not a SaaS tenant model), hosted on the company's intranet in containers, and tuned to the discipline of **Capital Authorization Requests (CAR), Front-End Loading (FEL), Early Equipment Management (EEM), and benefits realization** at a scale of 100–500 users across 200+ concurrent projects ranging from $25,000 refurbishments to $250,000,000 greenfields.
+It serves the company that owns the plant, and the engineering, construction, EPCM and consulting firms that design, build and manage projects for it. Each organization runs its own installation (not a SaaS tenant model), hosted on its intranet in containers. What is built today is the owner's capital path, tuned to the discipline of **Capital Authorization Requests (CAR), Front-End Loading (FEL), Early Equipment Management (EEM), and benefits realization** at a scale of 100–500 users across 200+ concurrent projects ranging from $25,000 refurbishments to $250,000,000 greenfields.
 
-**Target context:** distilling, bottling, food & beverage manufacturing, chemicals, and similar process industries where TPM is the operating language.
+**Lead vertical:** distilling, bottling, food & beverage manufacturing, chemicals, and similar process industries where TPM is the operating language. It is the first and deepest target, not a limit (`§01`, 2026-12-18).
 
 **The one question the whole system is organized around**, phrased the way a plant manager would: *"Did the asset start up clean, and did Operations and Maintenance inherit something they could run?"* Every capability, every workflow, every metric in pro_manage ties back to that.
 
@@ -138,7 +138,7 @@ pro_manage pins against JSON field shapes rather than specific constraint codes,
 ## Design principles
 
 - **The plant is the customer.** Every design decision ends at "did the asset start up clean, and can Operations and Maintenance run it?" If the FSD can't answer yes, the FSD is wrong.
-- **Owner-side, not vendor-side.** This is an instrument for the people buying and running the asset, not for the engineering firm building it.
+- **Owner and delivery side, one system.** The owner buying and running the asset and the engineering, construction, and consulting firms delivering it each get an instrument built for their side of the project (`§01`, 2026-12-18; delivery-side design proposed in `§17`). The plant's question stays the test for both.
 - **Operator and maintenance participation is a feature, not a courtesy.** Design reviews, commissioning rehearsals, turnover sign-off, and MP-information authoring all route through the people who will live with the asset. The system refuses to pretend they can be an audience rather than participants.
 - **Governance in-band, not alongside.** Advisory guidance surfaces at the decision point. Audit happens in the same transaction as the mutation.
 - **MP information must flow.** The single most under-practiced TPM discipline (feeding what was learned from the last asset into the design of the next) is a first-class feature with explicit UX and automation, not an unread folder.
